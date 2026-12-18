@@ -27,7 +27,8 @@ I designed an NFC business card that shares a link when tapped against a compati
 
 
 ## Schematic
-<img width="1174" height="858" alt="image" src="https://github.com/user-attachments/assets/5462df00-e9e4-4a8f-bcdb-d35711504105" />
+
+<img width="940" height="604" alt="image" src="https://github.com/user-attachments/assets/08fa32c6-d600-4cf3-a8b1-a730133aba00" />
 
 
 ## PCB Layout
