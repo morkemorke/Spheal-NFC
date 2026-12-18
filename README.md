@@ -32,8 +32,8 @@ I designed an NFC business card that shares a link when tapped against a compati
 
 
 ## PCB Layout
+<img width="1914" height="1079" alt="image" src="https://github.com/user-attachments/assets/77b0cef1-9b30-477a-b61a-7e1d7c438296" />
 
-<img width="940" height="604" alt="image" src="https://github.com/user-attachments/assets/08fa32c6-d600-4cf3-a8b1-a730133aba00" />
 
 
 ## 3D Preview
